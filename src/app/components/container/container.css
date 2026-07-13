@@ -1,0 +1,18 @@
+.container{
+    display: flex;
+    height: calc(100vh- 180px);
+    margin-top: 20px;
+    
+}
+.container>app-main{
+    flex: 2;
+    
+}
+.container>app-aside{
+    flex: 1;
+}
+@media(max-width:900px){
+    .container{
+        flex-direction: column;
+    }
+}

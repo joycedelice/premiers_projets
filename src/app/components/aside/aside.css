@@ -1,0 +1,24 @@
+aside{
+    height: 400px;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 2rem;
+    color: white;
+}
+.aside_container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 2rem;
+    color: white;
+}
+@media(max-width:600px){
+    .aside_container{
+        font-size: 1.5rem;
+    }
+}
